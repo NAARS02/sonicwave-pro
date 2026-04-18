@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Sampled from ezgif-frame-001 edge pixels (TL/TR/BL/mid-edge ≈ #010101) */
+  --bg-sequence: #010101;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-sequence);
+  color: rgba(255, 255, 255, 0.6);
+}

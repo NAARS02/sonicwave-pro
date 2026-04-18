@@ -1,0 +1,9 @@
+/node_modules
+/.next
+/out
+
+# Duplicate source frames at repo root (same files as public/frames/)
+/ezgif-frame-*.jpg
+*.tsbuildinfo
+npm-debug.log*
+.DS_Store
